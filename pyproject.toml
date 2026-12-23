@@ -1,0 +1,31 @@
+[project]
+name = "leen"
+version = "3.6.0"
+description = "Leen - مساعد الأم والطفل"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "flet>=1.0.0",
+    "flet-audio>=0.1.0",
+    "flet-audio-recorder>=0.1.0",
+    "numpy>=1.26.0",
+]
+
+[tool.flet]
+org = "com.leen"
+product = "Leen"
+company = "Leen Team"
+copyright = "Copyright (C) 2026 Leen Team"
+
+[tool.flet.app]
+path = "."
+assets_dir = "assets"
+icon = "assets/Icon/leen_icon.png"
+
+[tool.flet.android.permission]
+"android.permission.RECORD_AUDIO" = true
+"android.permission.MODIFY_AUDIO_SETTINGS" = true
+
+[tool.flet.android]
+package_name = "com.reaya.babycare"
+min_sdk_version = 24
+
